@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=E4E4E7&center=true&vCenter=true&width=640&lines=pratham2025+%2F%2F+ml+engineer+%26+builder;shipping+rag+pipelines%2C+cv+models+%26+full-stack+apps;turning+messy+data+into+prod+systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=E4E4E7&center=true&vCenter=true&width=680&lines=pratham2025+%2F%2F+ml+engineer+%26+builder;shipping+local-llm+agents%2C+rag+pipelines+%26+cv+models;ollama+%C2%B7+react+%2B+ts+%C2%B7+fastapi+%C2%B7+aws" alt="Typing SVG" />
   </a>
 </div>
 
@@ -9,30 +9,32 @@
     <td valign="top" width="65%">
       <h1>hey, i'm prathmesh ✦</h1>
       <p><sub><b>ML Engineer @ Gatetutor Infoedge Pvt Ltd</b> · B.Tech CSE</sub></p>
-      <p>i build production AI systems and full-stack apps that actually ship — from hybrid RAG pipelines and CNNs to automated cloud scrapers.</p>
+      <p>i build privacy-first local AI agents, production ML systems, and full-stack apps that actually ship — from Ollama desktop agents and hybrid RAG to automated cloud pipelines.</p>
 <pre>
 pratham = {
     "role": "Machine Learning Engineer",
-    "focus": ["GenAI & Hybrid RAG", "Computer Vision", "Cloud & MLOps"],
+    "focus": ["Local-LLM Agents", "Hybrid RAG", "Computer Vision"],
+    "latest": "Iris — local Gmail triage agent (Ollama + Playwright)",
     "shipped": "getnotify.in — 15+ portals automated",
-    "stack": ["Python", "PyTorch", "FastAPI", "AWS", "Docker"],
+    "stack": ["Python", "PyTorch", "FastAPI", "React", "AWS"],
     "vibe": "low ego, high craft, always shipping",
 }
 </pre>
       <ul>
+        <li>✦ just shipped <a href="https://github.com/pratham2025/Iris-GMail-Agent"><b>Iris</b></a> — a 100% local-LLM Gmail triage &amp; digest desktop agent</li>
         <li>🔭 building <b>LLMs, Hybrid RAG &amp; CV systems</b> in production</li>
-        <li>⚡ deploying scalable backends with <b>FastAPI, Docker &amp; AWS</b></li>
+        <li>⚡ deploying full-stack backends with <b>FastAPI, React, Docker &amp; AWS</b></li>
         <li>📡 running <a href="https://getnotify.in"><b>GetNotify.in</b></a> on automated GitHub Actions pipelines</li>
-        <li>💬 always down to talk AI, systems, or cool side projects</li>
       </ul>
       <p>
         <a href="https://www.linkedin.com/in/prathamesh-patil-b70587230/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-09090B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
         <a href="mailto:prathmeshpatiltoi@gmail.com"><img src="https://img.shields.io/badge/Email-09090B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
         <a href="https://getnotify.in" target="_blank"><img src="https://img.shields.io/badge/GetNotify.in-FFFFFF?style=for-the-badge&logo=vercel&logoColor=black" alt="GetNotify.in" /></a>
+        <a href="https://buymeacoffee.com/pratham2025" target="_blank"><img src="https://img.shields.io/badge/Coffee-09090B?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Buy Me a Coffee" /></a>
       </p>
     </td>
     <td align="center" valign="middle" width="35%">
-      <img src="./Gemini_Generated_Image.png" width="250" alt="Prathmesh Patil" />
+      <img src="./Gemini_Generated_Image.png" width="255" alt="Prathmesh Patil" />
       <br />
       <sub><i>no noise. just craft.</i></sub>
     </td>
@@ -42,6 +44,21 @@ pratham = {
 ---
 
 ## ⚡ things i've shipped
+
+<table>
+  <tr>
+    <td valign="top" width="100%">
+      <h3>✦ <a href="https://github.com/pratham2025/Iris-GMail-Agent">Iris — Local Email Triage &amp; Digest Agent</a> <code>NEW</code> <code>LOCAL LLM</code> <code>MIT</code></h3>
+      <p>A privacy-first, local-LLM Gmail monitor, smart triage engine, 6-hour briefing generator, and Gmail-style desktop &amp; web app powered by <b>Ollama (<code>qwen3.5:4b</code>)</b> and <b>Playwright</b>.</p>
+      <ul>
+        <li><b>100% Local &amp; Offline</b> — syncs via a persistent Chrome session (no GCP OAuth app needed), stores data in <b>SQLite + FTS5</b>, and runs triage on your local GPU</li>
+        <li><b>3-Stage Filter &amp; Adaptive Feedback</b> — marking emails <i>Important</i> or <i>Noise</i> teaches Stage-1 sender rules and calibrates future Ollama prompts</li>
+        <li><b>24/7 Windows System Tray + Rich Replica</b> — silent <code>pythonw.exe</code> background worker with sleep/wake catch-up, WinRT toast alerts, sanitized HTML iframe rendering &amp; attachment caching</li>
+      </ul>
+      <sub><code>Python 3.11+</code> · <code>Ollama (qwen3.5:4b)</code> · <code>FastAPI</code> · <code>React</code> · <code>TypeScript</code> · <code>Tailwind</code> · <code>SQLite FTS5</code> · <code>Playwright</code></sub>
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>
@@ -95,16 +112,17 @@ pratham = {
 ## 🧰 the stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,js,cpp,dart,pytorch,tensorflow,sklearn,opencv,fastapi,flask,django,postgres,supabase,aws,docker,githubactions&theme=dark&perline=9" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,java,cpp,dart,pytorch,tensorflow,sklearn,opencv,react,tailwind,fastapi,flask,django,postgres,sqlite,supabase,aws,docker,githubactions&theme=dark&perline=7" alt="Tech Stack" />
 </div>
 
 <br />
 
 | domain | tools &amp; frameworks |
 | :--- | :--- |
-| **ai / ml &amp; genai** | `PyTorch` · `TensorFlow` · `Keras` · `Scikit-learn` · `OpenCV` · `LLMs` · `Hybrid RAG` · `Transformers` · `FAISS` · `TF-IDF` |
-| **languages** | `Python` · `Java` · `JavaScript` · `C++` · `Dart` |
-| **backend &amp; data** | `FastAPI` · `Flask` · `Django` · `REST APIs` · `PostgreSQL` · `Supabase` · `NumPy` · `Pandas` · `Matplotlib` · `Seaborn` |
+| **ai / ml &amp; genai** | `PyTorch` · `TensorFlow` · `Keras` · `Scikit-learn` · `OpenCV` · `Ollama` · `LLMs` · `Hybrid RAG` · `Transformers` · `FAISS` · `TF-IDF` |
+| **languages** | `Python` · `TypeScript` · `JavaScript` · `Java` · `C++` · `Dart` |
+| **web, backend &amp; automation** | `React` · `Tailwind CSS` · `FastAPI` · `Flask` · `Django` · `Playwright` · `Selenium` · `REST APIs` |
+| **databases &amp; data** | `PostgreSQL` · `SQLite (FTS5)` · `Supabase` · `NumPy` · `Pandas` · `Matplotlib` · `Seaborn` |
 | **cloud &amp; mlops** | `AWS (EC2, S3, Amplify, Lightsail)` · `Docker` · `GitHub Actions` · `MLflow` · `Jupyter` |
 
 ---
