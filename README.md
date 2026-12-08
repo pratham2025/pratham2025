@@ -143,22 +143,22 @@ pratham = {
   <table>
     <tr>
       <td align="center" width="50%">
-        <img src="https://github-readme-stats.vercel.app/api?username=pratham2025&show_icons=true&bg_color=0d1117&border_color=27272a&title_color=ffffff&icon_color=ffffff&text_color=a1a1aa&hide_rank=false" alt="Prathmesh GitHub Stats" width="100%" />
+        <img src="https://github-stats-extended.vercel.app/api?username=pratham2025&show_icons=true&bg_color=0d1117&border_color=27272a&title_color=ffffff&icon_color=ffffff&text_color=a1a1aa&hide_rank=false" alt="Prathmesh GitHub Stats" width="100%" />
       </td>
       <td align="center" width="50%">
-        <img src="https://nirzak-streak-stats.vercel.app/?user=pratham2025&background=0d1117&border=27272a&stroke=27272a&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=a1a1aa&sideLabels=a1a1aa&dates=71717a" alt="GitHub Streak" width="100%" />
+        <img src="https://streak-stats.demolab.com/?user=pratham2025&background=0d1117&border=27272a&stroke=27272a&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=a1a1aa&sideLabels=a1a1aa&dates=71717a" alt="GitHub Streak" width="100%" />
       </td>
     </tr>
   </table>
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pratham2025&layout=compact&bg_color=0d1117&border_color=27272a&title_color=ffffff&text_color=a1a1aa" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=pratham2025&layout=compact&bg_color=0d1117&border_color=27272a&title_color=ffffff&text_color=a1a1aa" alt="Top Languages" />
 
   <br /><br />
 
   <details>
-    <summary><sub>🏆 view github trophies</sub></summary>
+    <summary><sub>📈 view contribution graph &amp; profile summary</sub></summary>
     <br />
-    <img src="https://github-profile-trophy.vercel.app/?username=pratham2025&theme=onedark&no-bg=true&no-frame=true&margin-w=12" alt="GitHub Trophies" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pratham2025&theme=github_dark" alt="GitHub Contribution Summary" />
   </details>
 </div>
 
