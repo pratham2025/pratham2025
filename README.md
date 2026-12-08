@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=E4E4E7&center=true&vCenter=true&width=680&lines=pratham2025+%2F%2F+ml+engineer+%26+builder;shipping+local-llm+agents%2C+rag+pipelines+%26+cv+models;ollama+%C2%B7+react+%2B+ts+%C2%B7+fastapi+%C2%B7+aws" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=E4E4E7&center=true&vCenter=true&width=700&lines=pratham2025+%2F%2F+software+engineer+%40+first+insight;shipping+ai+systems%2C+local-llm+agents+%26+full-stack+apps;ollama+%C2%B7+react+%2B+ts+%C2%B7+fastapi+%C2%B7+aws" alt="Typing SVG" />
   </a>
 </div>
 
@@ -8,22 +8,22 @@
   <tr>
     <td valign="top" width="65%">
       <h1>hey, i'm prathmesh ✦</h1>
-      <p><sub><b>ML Engineer @ Gatetutor Infoedge Pvt Ltd</b> · B.Tech CSE</sub></p>
-      <p>i build privacy-first local AI agents, production ML systems, and full-stack apps that actually ship — from Ollama desktop agents and hybrid RAG to automated cloud pipelines.</p>
+      <p><sub><b>Software Engineer @ First Insight Corporation</b> · prev. ML Engineer @ Gatetutor Infoedge · B.Tech CSE</sub></p>
+      <p>i build production AI/ML systems, privacy-first local agents, and full-stack apps that actually ship — from Ollama desktop agents and hybrid RAG to automated cloud pipelines.</p>
 <pre>
 pratham = {
-    "role": "Machine Learning Engineer",
-    "focus": ["Local-LLM Agents", "Hybrid RAG", "Computer Vision"],
+    "role": "Software Engineer @ First Insight Corporation",
+    "prev": "ML Engineer @ Gatetutor Infoedge",
+    "focus": ["AI / ML", "Local-LLM Agents", "Hybrid RAG"],
     "latest": "Iris — local Gmail triage agent (Ollama + Playwright)",
     "shipped": "getnotify.in — 15+ portals automated",
-    "stack": ["Python", "PyTorch", "FastAPI", "React", "AWS"],
     "vibe": "low ego, high craft, always shipping",
 }
 </pre>
       <ul>
+        <li>💼 currently <b>Software Engineer @ First Insight Corporation</b> (Remote · AI &amp; ML)</li>
         <li>✦ just shipped <a href="https://github.com/pratham2025/Iris-GMail-Agent"><b>Iris</b></a> — a 100% local-LLM Gmail triage &amp; digest desktop agent</li>
-        <li>🔭 building <b>LLMs, Hybrid RAG &amp; CV systems</b> in production</li>
-        <li>⚡ deploying full-stack backends with <b>FastAPI, React, Docker &amp; AWS</b></li>
+        <li>⚡ deploying full-stack AI systems with <b>FastAPI, React, Docker &amp; AWS</b></li>
         <li>📡 running <a href="https://getnotify.in"><b>GetNotify.in</b></a> on automated GitHub Actions pipelines</li>
       </ul>
       <p>
